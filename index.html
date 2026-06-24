@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerelt's profile</title>
+    <style>
+        /* Base Reset and Background Setup */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            color: #333;
+        }
+
+        /* Typography Customization */
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+            color: #1a1a1a;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: #666;
+            margin-top: 0;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        /* Responsive Layout Container */
+        .app-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            width: 100%;
+            max-width: 900px;
+        }
+
+        /* App Card Styling */
+        .app-item {
+            background-color: #ffffff;
+            border-radius: 16px;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Hover Feedback Animations */
+        .app-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        /* Label Design Styling */
+        .app-item span {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #444;
+        }
+
+        /* Clickable App Wrapping Link */
+        .app-item a {
+            display: inline-block;
+            transition: transform 0.2s ease;
+        }
+
+        .app-item a:hover {
+            transform: scale(1.08);
+        }
+
+        /* Standardized Image Configurations */
+        .app-item img {
+            object-fit: contain;
+            width: 90px;
+            height: 90px;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <h1>These are my top 3 apps</h1>
+    <h2>Click to visit</h2>
+     
+    <!-- App Container Grid Wrapper -->
+    <div class="app-container">
+        
+        <!-- App 1: YouTube -->
+        <div class="app-item">
+            <span>YouTube</span>
+            <a href="https://www.youtube.com/">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png" alt="YouTube Logo">
+            </a>
+        </div>
+         
+        <!-- App 2: TikTok -->
+        <div class="app-item">
+            <span>TikTok</span>
+            <a href="https://www.tiktok.com/">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvQHkkzWJBXyAHKcdVe2KQ3kYJvneBO-zUag&s" alt="TikTok Logo">
+            </a>
+        </div>
+     
+        <!-- App 3: Instagram -->
+        <div class="app-item">
+            <span>Instagram</span>
+            <a href="https://www.instagram.com/">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram Logo">
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
